@@ -10,7 +10,7 @@ Or take everything at once: [all A4 sheets](https://github.com/bananafry/gta6-pr
 
 ## Made to be written on
 
-This is my Key Lento after exploring it: shops, cards, stashes, tricks, and crosses on the buildings I have finished. (Small spoilers for Key Lento.)
+This is my Key Lento after a month of exploring. Shops and cards are written in, an X is a toolbox, a triangle is a flamingo. Make up your own signs. (Small spoilers for Key Lento.)
 
 <img src="assets/notes.jpg" width="560" alt="Two printed Key Lento sheets covered in pencil notes">
 
